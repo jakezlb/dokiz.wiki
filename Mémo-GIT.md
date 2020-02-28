@@ -9,9 +9,9 @@ git push origin nomdevotrebranche (push votre local sur votre branche)
 
 **Mettre en ligne la branche**
 
- git push --set-upstream origin adeline
+ git push --set-upstream origin nomdevotrebranche 
 
-**Ajouter une modification quand je suis sûr ma branche**
+**Ajouter une modification quand je suis sur ma branche**
 
 git add
 
@@ -21,11 +21,11 @@ git checkout master
 
 git pull sur la master,
 
-git merge NomBranche 
+git merge nomdevotrebranche 
 
-git push de NomBranche  
+git push de nomdevotrebranche 
 
-git checkout NomBranche
+git checkout nomdevotrebranche 
 
 git merge master
 

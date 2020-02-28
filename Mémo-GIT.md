@@ -1,4 +1,4 @@
-**Pour créer votre propre branche, 3 lignes de commande sont à rentrer **
+**Pour créer votre propre branche, 3 lignes de commande sont à rentrer**
 
 git pull (pour vérifier que vous avez tous les fichiers présents sur master)
 
@@ -11,7 +11,7 @@ git push origin nomdevotrebranche (push votre local sur votre branche)
 
  git push --set-upstream origin adeline
 
-**Ajouter une modification quand je suis sûr ma branche **
+**Ajouter une modification quand je suis sûr ma branche**
 
 git add
 
@@ -30,6 +30,6 @@ git checkout NomBranche
 git merge master
 
 
-**Afficher le schéma des push **
+**Afficher le schéma des push**
 
  git log --oneline --graph

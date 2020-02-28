@@ -1,4 +1,5 @@
-$branchName = nom de votre branche
+_$branchName = nom de votre branche_
+
 
 **Pour créer votre propre branche, 3 lignes de commande sont à rentrer**
 

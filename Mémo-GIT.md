@@ -1,4 +1,5 @@
 **Pour créer votre propre branche, 3 lignes de commande sont à rentrer **
+
 git pull (pour vérifier que vous avez tous les fichiers présents sur master)
 
 git checkout -b nomdevotrebranche (création de votre branche)
